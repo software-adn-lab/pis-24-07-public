@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "Si usas los resultados o datos de este proyecto, cítalo con estos datos."
+type: dataset
+title: "PIS-24-07: Construcción de un artefacto para la detección de antipatrones en el ciclo de vida del desarrollo de software"
+abstract: "Resultados y datos del proyecto PIS-24-07 de la Escuela Politécnica Nacional, que desarrolló el Artefacto Detector de Antipatrones ADN para detectar antipatrones en la gestión de proyectos, el análisis de requisitos, el diseño y la implementación de software."
+authors:
+  - family-names: Flores
+    given-names: Pamela
+    affiliation: Escuela Politécnica Nacional
+  - family-names: Anchundia
+    given-names: "Carlos E."
+    affiliation: Escuela Politécnica Nacional
+  - family-names: Mosquera
+    given-names: Marcela
+    affiliation: Escuela Politécnica Nacional
+  - family-names: Rivera
+    given-names: Richard
+    affiliation: Escuela Politécnica Nacional
+  - family-names: Rocha
+    given-names: Evelin
+    affiliation: Escuela Politécnica Nacional
+  - family-names: Sarasti
+    given-names: Sebastian
+    affiliation: Escuela Politécnica Nacional
+  - family-names: Valladares
+    given-names: Jimmy
+    affiliation: Escuela Politécnica Nacional
+repository-code: "https://github.com/software-adn-lab/pis-24-07-public"
+url: "https://adn-software.epn.edu.ec/es/proyectos/pis-24-07"
+license: Apache-2.0
+date-released: "2026-10-31"
+keywords:
+  - antipatrones
+  - ingeniería de software
+  - ciclo de vida del desarrollo de software
+  - detección
+  - design science research

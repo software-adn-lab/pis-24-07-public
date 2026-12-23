@@ -1,0 +1,61 @@
+id_caso,muestra,antipatron_scrum,actividad_scrum
+SC31,publicada,Not enforcing the time-box,Daily Scrum
+SC31,publicada,#NoDocumentation,Sprint Retrospective
+SC47,publicada,Planning too detailed,Sprint Planning
+SC52,publicada,Planning too detailed,Sprint Planning
+SC52,publicada,Unfinished business,Sprint Planning
+SC86,publicada,Outdated issues,Product Backlog
+SC86,publicada,Planning too detailed,Sprint Planning
+SC86,publicada,#NoDocumentation,Sprint Retrospective
+SC94,publicada,No routine,Daily Scrum
+SC94,publicada,Over-sized,Product Backlog
+SC94,publicada,Planning too detailed,Sprint Planning
+SC94,publicada,#NoDocumentation,Sprint Retrospective
+SC164,ampliada,#NoDocumentation,Sprint Retrospective
+SC165,ampliada,100% in advance,Product Backlog
+SC167,ampliada,100% in advance,Product Backlog
+SC169,ampliada,100% in advance,Product Backlog
+SC169,ampliada,Planning too detailed,Sprint Planning
+SC170,ampliada,Unfinished business,Sprint Planning
+SC170,ampliada,#NoRetro,Sprint Retrospective
+SC171,ampliada,100% in advance,Product Backlog
+SC171,ampliada,Planning too detailed,Sprint Planning
+SC172,ampliada,#NoDocumentation,Sprint Retrospective
+SC173,ampliada,100% in advance,Product Backlog
+SC173,ampliada,Planning too detailed,Sprint Planning
+SC173,ampliada,#NoDocumentation,Sprint Retrospective
+SC175,ampliada,100% in advance,Product Backlog
+SC175,ampliada,Planning too detailed,Sprint Planning
+SC175,ampliada,Unfinished business,Sprint Planning
+SC175,ampliada,#NoDocumentation,Sprint Retrospective
+SC176,ampliada,100% in advance,Product Backlog
+SC176,ampliada,Planning too detailed,Sprint Planning
+SC176,ampliada,#NoDocumentation,Sprint Retrospective
+SC177,ampliada,100% in advance,Product Backlog
+SC177,ampliada,Planning too detailed,Sprint Planning
+SC177,ampliada,#NoDocumentation,Sprint Retrospective
+SC180,ampliada,Not enforcing the time-box,Daily Scrum
+SC180,ampliada,100% in advance,Product Backlog
+SC180,ampliada,Planning too detailed,Sprint Planning
+SC180,ampliada,#NoDocumentation,Sprint Retrospective
+SC182,ampliada,100% in advance,Product Backlog
+SC182,ampliada,Planning too detailed,Sprint Planning
+SC182,ampliada,#NoDocumentation,Sprint Retrospective
+SC183,ampliada,Not enforcing the time-box,Daily Scrum
+SC183,ampliada,100% in advance,Product Backlog
+SC183,ampliada,Planning too detailed,Sprint Planning
+SC183,ampliada,Unfinished business,Sprint Planning
+SC183,ampliada,#NoDocumentation,Sprint Retrospective
+SC185,ampliada,100% in advance,Product Backlog
+SC185,ampliada,Planning too detailed,Sprint Planning
+SC185,ampliada,#NoDocumentation,Sprint Retrospective
+SC186,ampliada,100% in advance,Product Backlog
+SC186,ampliada,Planning too detailed,Sprint Planning
+SC186,ampliada,#NoDocumentation,Sprint Retrospective
+SC188,ampliada,100% in advance,Product Backlog
+SC188,ampliada,Planning too detailed,Sprint Planning
+SC188,ampliada,#NoDocumentation,Sprint Retrospective
+SC190,ampliada,100% in advance,Product Backlog
+SC191,ampliada,Planning too detailed,Sprint Planning
+SC191,ampliada,Unfinished business,Sprint Planning
+SC191,ampliada,#NoDocumentation,Sprint Retrospective

@@ -1,0 +1,33 @@
+id_caso,repositorio,antipatron,condiciones_cumplidas,condiciones_totales,resultado
+SC47,compartido con SC52,Blob,1,3,no detectado
+SC47,compartido con SC52,Functional Decomposition,3,5,probable
+SC47,compartido con SC52,Spaghetti Code,3,5,probable
+SC47,compartido con SC52,Swiss Army Knife,0,1,no detectado
+SC52,compartido con SC47,Blob,1,3,no detectado
+SC52,compartido con SC47,Functional Decomposition,3,5,probable
+SC52,compartido con SC47,Spaghetti Code,3,5,probable
+SC52,compartido con SC47,Swiss Army Knife,0,1,no detectado
+SC180,compartido con SC183,Blob,2,3,probable
+SC180,compartido con SC183,Functional Decomposition,4,5,probable
+SC180,compartido con SC183,Spaghetti Code,5,5,detectado
+SC180,compartido con SC183,Swiss Army Knife,0,1,no detectado
+SC181,componente 1,Blob,1,3,no detectado
+SC181,componente 1,Functional Decomposition,2,5,no detectado
+SC181,componente 1,Spaghetti Code,3,5,probable
+SC181,componente 1,Swiss Army Knife,0,1,no detectado
+SC181,componente 2,Blob,1,3,no detectado
+SC181,componente 2,Functional Decomposition,2,5,no detectado
+SC181,componente 2,Spaghetti Code,2,5,no detectado
+SC181,componente 2,Swiss Army Knife,0,1,no detectado
+SC183,compartido con SC180,Blob,2,3,probable
+SC183,compartido con SC180,Functional Decomposition,4,5,probable
+SC183,compartido con SC180,Spaghetti Code,5,5,detectado
+SC183,compartido con SC180,Swiss Army Knife,0,1,no detectado
+SC190,,Blob,0,3,no detectado
+SC190,,Functional Decomposition,3,5,probable
+SC190,,Spaghetti Code,3,5,probable
+SC190,,Swiss Army Knife,0,1,no detectado
+SC193,,Blob,1,3,no detectado
+SC193,,Functional Decomposition,3,5,probable
+SC193,,Spaghetti Code,4,5,probable
+SC193,,Swiss Army Knife,0,1,no detectado
