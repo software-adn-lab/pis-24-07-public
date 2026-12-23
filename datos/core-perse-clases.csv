@@ -1,0 +1,139 @@
+id_caso,ejecucion,clase,resultado,puntaje,wmc,atfd,tcc,fan_in,fan_out,lrc
+SC47,1,UserRepository,god class,0.62,7,0,0.0,0,0,1
+SC47,1,PhotoRepository,sospechosa,0.37,2,0,0.0,0,0,1
+SC47,1,PhotoRepository,god class,0.47,4,0,0.0,0,0,1
+SC47,1,SavePhotoUseCase,sospechosa,0.37,2,0,0.0,0,0,1
+SC47,1,LikePublicationUseCase,sospechosa,0.37,2,0,0.0,0,0,1
+SC47,1,CreateAdoptionPublicationUseCase,sospechosa,0.37,2,0,0.0,0,0,1
+SC47,1,DislikePublicationUseCase,sospechosa,0.37,2,0,0.0,0,0,1
+SC47,1,PhotoFastAPIController,sospechosa,0.37,2,0,0.0,0,0,1
+SC47,1,AdoptionFastApiController,god class,0.42,3,0,0.0,0,0,1
+SC47,1,PublicationRepositroy,god class,0.72,9,0,0.0,0,0,1
+SC52,1,IPublicationRepository,god class,0.47,2,0,0.0,0,0,1
+SC52,1,UploadImageUseCase,god class,0.47,2,0,0.0,0,0,1
+SC52,1,ListAdoptionsUseCase,god class,0.47,2,0,0.0,0,0,1
+SC52,1,CreateAdoptionUseCase,god class,0.47,2,0,0.0,0,0,1
+SC52,1,AxiosAdoptionRepository,god class,0.47,2,0,0.0,0,0,1
+SC164,1,TBL_ASISTENCIA,sospechosa,0.36,23,0,0.23,0,0,1
+SC164,1,TBL_ASISTENCIA_ESPECIAL,sospechosa,0.28,15,0,0.35,0,0,1
+SC164,1,TBL_ASISTENCIA_TECNICA,sospechosa,0.28,13,0,0.29,0,0,1
+SC164,1,TBL_CALENDARIO_ACADEMICO,sospechosa,0.31,13,0,0.1,0,0,1
+SC164,1,TBL_CARACTERISTICAS_COMP,sospechosa,0.36,23,0,0.23,0,0,1
+SC164,1,TBL_CUSTODIO,god class,0.46,35,0,0.04,0,0,1
+SC164,1,TBL_DOCENTE,sospechosa,0.27,9,0,0.17,0,0,1
+SC164,1,TBL_EQUIPO,god class,0.44,31,0,0.04,0,0,1
+SC164,1,TBL_EQUIPO_CUSTODIO,sospechosa,0.31,17,0,0.28,0,0,1
+SC164,1,TBL_ESTUDIANTE,sospechosa,0.27,9,0,0.17,0,0,1
+SC164,1,TBL_ESTUDIANTE_SERVICIO,sospechosa,0.37,25,0,0.2,0,0,1
+SC164,1,TBL_HISTORIAL_EQUIPO,sospechosa,0.34,21,0,0.27,0,0,1
+SC164,1,TBL_HISTORIAL_UBIC_EQUIPO,sospechosa,0.31,17,0,0.28,0,0,1
+SC164,1,TBL_JUSTIFICACION_INCIDENTE,sospechosa,0.28,13,0,0.29,0,0,1
+SC164,1,TBL_PERSONAL_LABFIS,sospechosa,0.36,21,0,0.08,0,0,1
+SC164,1,TBL_PRESTAMO_EQUIPO,god class,0.44,35,0,0.18,0,0,1
+SC164,1,TBL_SOLICITUD_SERVICIOS,god class,0.51,43,0,0.1,0,0,1
+SC164,1,TBL_USUARIO,sospechosa,0.39,25,0,0.1,0,0,1
+SC164,1,TBL_USUARIO_PRESTAMO,god class,0.41,29,0,0.15,0,0,1
+SC164,1,TBP_CARACT_EQUIPO,sospechosa,0.29,17,0,0.4,0,0,1
+SC164,1,TBP_TIPO_SERVICIO,sospechosa,0.27,9,0,0.17,0,0,1
+SC164,1,TBP_UBICACION_EQUIPO,sospechosa,0.29,11,0,0.13,0,0,1
+SC165,1,address,sospechosa,0.38,25,0,0.2,0,0,1
+SC165,1,banks,sospechosa,0.28,11,0,0.13,0,0,1
+SC165,1,contract,god class,0.44,33,0,0.22,0,0,1
+SC165,1,deparment,sospechosa,0.27,13,0,0.29,0,0,1
+SC165,1,discount,sospechosa,0.32,17,0,0.18,0,0,1
+SC165,1,familiar,sospechosa,0.38,25,0,0.2,0,0,1
+SC165,1,income,sospechosa,0.32,17,0,0.18,0,0,1
+SC165,1,parameters,sospechosa,0.29,15,0,0.27,0,0,1
+SC165,1,paymentMethods,sospechosa,0.34,21,0,0.27,0,0,1
+SC165,1,payroll,sospechosa,0.38,23,0,0.11,0,0,1
+SC165,1,person,god class,0.45,33,0,0.12,0,0,1
+SC165,1,positions,sospechosa,0.31,17,0,0.21,0,0,1
+SC165,1,user,sospechosa,0.32,15,0,0.09,0,0,1
+SC167,1,Accion,sospechosa,0.37,17,0,0.28,0,0,1
+SC167,1,Mantenimiento,god class,0.44,21,0,0.19,0,0,1
+SC167,1,Operacion,sospechosa,0.31,13,0,0.29,0,0,1
+SC167,1,PlanMantenimiento,god class,0.41,19,0,0.23,0,0,1
+SC167,1,Plantilla,sospechosa,0.39,19,0,0.33,0,0,1
+SC167,1,Rango,sospechosa,0.27,9,0,0.17,0,0,1
+SC167,1,Tecnico,sospechosa,0.31,13,0,0.31,0,0,1
+SC167,1,Usuario,sospechosa,0.33,13,0,0.18,0,0,1
+SC168,1,cliente,sospechosa,0.38,25,0,0.07,0,0,1
+SC168,1,comprobante_de_retencion,sospechosa,0.38,25,0,0.07,0,0,1
+SC168,1,comprobante_de_retencion_detalle,sospechosa,0.33,19,0,0.17,0,0,1
+SC168,1,destinatario,sospechosa,0.36,23,0,0.09,0,0,1
+SC168,1,direccion,sospechosa,0.27,9,0,0.17,0,0,1
+SC168,1,empresa,god class,0.45,37,0,0.03,0,0,1
+SC168,1,factura,god class,0.49,43,0,0.03,0,0,1
+SC168,1,factura_detalle,sospechosa,0.39,27,0,0.09,0,0,1
+SC168,1,factura_pago,sospechosa,0.34,21,0,0.14,0,0,1
+SC168,1,guia_de_remision,god class,0.41,30,0,0.05,0,0,1
+SC168,1,impuesto,sospechosa,0.29,11,0,0.13,0,0,1
+SC168,1,nota_de_credito,god class,0.46,39,0,0.04,0,0,1
+SC168,1,nota_de_credito_detalle,sospechosa,0.39,27,0,0.09,0,0,1
+SC168,1,nota_de_debito,sospechosa,0.39,27,0,0.06,0,0,1
+SC168,1,nota_de_debito_detalle,sospechosa,0.27,13,0,0.29,0,0,1
+SC168,1,nota_de_debito_pago,sospechosa,0.34,21,0,0.14,0,0,1
+SC168,1,producto,sospechosa,0.34,19,0,0.08,0,0,1
+SC168,1,producto_impuesto,sospechosa,0.29,15,0,0.26,0,0,1
+SC168,1,transportista,sospechosa,0.34,19,0,0.08,0,0,1
+SC168,1,usuario,sospechosa,0.33,17,0,0.1,0,0,1
+SC174,1,ResponseFormatter,god class,0.4,2,0,0.0,0,0,1
+SC174,1,MesagesResonsesGenerator,god class,0.47,3,0,0.0,0,0,1
+SC174,1,MessagesProxy,god class,0.4,2,0,0.0,0,0,1
+SC174,1,SintaxCleaner,god class,0.4,2,0,0.0,0,0,1
+SC174,1,BaseDataBuilder,god class,0.4,2,0,0.0,0,0,1
+SC174,1,DataBuilder,god class,0.4,2,0,0.0,0,0,1
+SC174,1,IntentRecognizerFactory,god class,0.4,2,0,0.0,0,0,1
+SC174,1,TransformerBasedSimilarityNetwork,god class,0.47,3,0,0.0,0,0,1
+SC174,2,ResponseFormatter,sospechosa,0.4,2,0,0.0,0,0,1
+SC174,2,MesagesResonsesGenerator,god class,0.47,3,0,0.0,0,0,1
+SC174,2,MessagesProxy,sospechosa,0.4,2,0,0.0,0,0,1
+SC174,2,SintaxCleaner,sospechosa,0.4,2,0,0.0,0,0,1
+SC174,2,BaseDataBuilder,sospechosa,0.4,2,0,0.0,0,0,1
+SC174,2,DataBuilder,sospechosa,0.4,2,0,0.0,0,0,1
+SC174,2,IntentRecognizerFactory,sospechosa,0.4,2,0,0.0,0,0,1
+SC174,2,TransformerBasedSimilarityNetwork,god class,0.47,3,0,0.0,0,0,1
+SC176,1,Login,sospechosa,0.34,3,0,0.0,0,0,1
+SC176,1,usuario,god class,0.47,8,0,0.0,0,0,1
+SC176,1,Administrador,god class,0.47,8,0,0.0,0,0,1
+SC176,1,Evento,sospechosa,0.32,2,0,0.0,0,0,1
+SC176,1,Ponente,sospechosa,0.32,2,0,0.0,0,0,1
+SC182,1,SingleIPScannner,god class,0.4,2,0,0.0,0,0,1
+SC182,1,Scanner,god class,0.4,2,0,0.0,0,0,1
+SC182,1,ScannerEcuador,god class,0.4,2,0,0.0,0,0,1
+SC182,1,ScannerCreator,god class,0.47,3,0,0.0,0,0,1
+SC182,1,ScannerContext,god class,0.4,2,0,0.0,0,0,1
+SC191,1,ProyectoDao,sospechosa,0.32,1,0,1.0,0,0,1
+SC191,1,AgregarLineaDeInvestigacionUseCase,sospechosa,0.32,1,0,1.0,0,0,1
+SC191,1,ConvocatoriaDAO,sospechosa,0.32,1,0,1.0,0,0,1
+SC191,1,CargaConfiguracionUseCase,sospechosa,0.32,1,0,1.0,0,0,1
+SC191,1,CargarAsignacionesPresupuestoUseCase,sospechosa,0.32,1,0,1.0,0,0,1
+SC191,1,SeccionPresupuestoController,god class,0.67,2,0,0.0,0,0,1
+SC191,1,NormativaProyectoInteractor,sospechosa,0.32,1,0,1.0,0,0,1
+SC191,1,CargarObjetivosDeDesarrolloUseCase,sospechosa,0.32,1,0,1.0,0,0,1
+SC191,1,CargarDatosPresupuesoUseCase,sospechosa,0.32,1,0,1.0,0,0,1
+SC191,1,ItemConvocatoriaDAO,sospechosa,0.32,1,0,1.0,0,0,1
+SC191,1,ConvocatoriaDAO,sospechosa,0.32,1,0,1.0,0,0,1
+SC191,1,AsignacioneResupuestoDAO,sospechosa,0.32,1,0,1.0,0,0,1
+SC192,1,RepositorioCitas,god class,0.47,2,0,0.0,0,0,1
+SC192,1,RepositorioPacientes,god class,0.47,2,0,0.0,0,0,1
+SC192,1,RepositorioConfigurarCataogo,god class,0.47,2,0,0.0,0,0,1
+SC192,1,RepositorioRecorridos,god class,0.47,2,0,0.0,0,0,1
+SC192,1,RepositorioPersonal,god class,0.47,2,0,0.0,0,0,1
+SC192,1,AgregadoCita,god class,0.47,2,0,0.0,0,0,1
+SC192,1,ControladorCitas,god class,0.47,2,0,0.0,0,0,1
+SC193,1,Guest,sospechosa,0.35,2,0,0.0,0,0,1
+SC193,1,IAccountRepository,god class,0.43,4,0,0.0,0,0,1
+SC193,1,AccountService,sospechosa,0.39,3,0,0.0,0,0,1
+SC193,1,TokenService,god class,0.43,4,0,0.0,0,0,1
+SC193,1,GuestService,god class,0.47,5,0,0.0,0,0,1
+SC193,1,ScoreService,sospechosa,0.35,2,0,0.0,0,0,1
+SC193,1,AchievementService,sospechosa,0.35,2,0,0.0,0,0,1
+SC193,1,IGuestRepository,god class,0.43,4,0,0.0,0,0,1
+SC193,1,Achievement,sospechosa,0.35,2,0,0.0,0,0,1
+SC193,1,Score,sospechosa,0.39,3,0,0.0,0,0,1
+SC193,1,IAchievementRepository,god class,0.47,5,0,0.0,0,0,1
+SC193,1,IThemeRepository,god class,0.47,5,0,0.0,0,0,1
+SC193,1,ThemeService,sospechosa,0.35,2,0,0.0,0,0,1
+SC193,1,File,sospechosa,0.35,2,0,0.0,0,0,1
+SC193,1,FileService,sospechosa,0.35,2,0,0.0,0,0,1

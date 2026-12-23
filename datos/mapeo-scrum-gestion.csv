@@ -1,0 +1,24 @@
+antipatron_scrum,actividad_scrum,antipatron_gestion,nivel_nplf,vinculacion
+Status report,Daily Scrum,Glass Case Plan,L,moderada
+No routine,Daily Scrum,Road to Nowhere,P,debil
+Not enforcing the time-box,Daily Scrum,Project Mismanagement,L,moderada
+Over-sized,Product Backlog,Fire Drill,F,fuerte
+Over-sized,Product Backlog,Inflexible Plan,F,fuerte
+Outdated issues,Product Backlog,Glass Case Plan,L,moderada
+Outdated issues,Product Backlog,Road to Nowhere,L,moderada
+100% in advance,Product Backlog,Inflexible Plan,F,fuerte
+Planning too detailed,Sprint Planning,Inflexible Plan,F,fuerte
+Too little planning,Sprint Planning,Road to Nowhere,F,fuerte
+Too little planning,Sprint Planning,Glass Case Plan,F,fuerte
+"No business objective, no Sprint Goal, just random stuff",Sprint Planning,Road to Nowhere,L,moderada
+Unfinished business,Sprint Planning,Fire Drill,L,moderada
+Unfinished business,Sprint Planning,Project Mismanagement,L,moderada
+Not delivering the Sprint Goal,Sprint,Fire Drill,F,fuerte
+Not delivering the Sprint Goal,Sprint,Project Mismanagement,F,fuerte
+No Sprint Review,Sprint Review,Glass Case Plan,P,debil
+No Sprint Review,Sprint Review,Road to Nowhere,P,debil
+Death by PowerPoint,Sprint Review,Project Mismanagement,P,debil
+#NoRetro,Sprint Retrospective,Glass Case Plan,L,moderada
+#NoRetro,Sprint Retrospective,Road to Nowhere,L,moderada
+#NoDocumentation,Sprint Retrospective,Glass Case Plan,P,debil
+#NoDocumentation,Sprint Retrospective,Project Mismanagement,P,debil
